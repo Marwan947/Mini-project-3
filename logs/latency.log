@@ -1,0 +1,12 @@
+Collecting samples for 60s (min 20) ...
+
+=== Recommendation Latency ===
+  samples : 72
+  cold    : 0
+  mean    : 2219.3 ms
+  p50     : 2190.0 ms
+  p95     : 3336.0 ms
+  p99     : 3487.0 ms
+  max     : 3487.0 ms
+
+  target  : p95 < 5000 ms  --> PASS
